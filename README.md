@@ -16,8 +16,8 @@
 | [homelab-data-analytics](https://github.com/sbarba33/homelab-data-analytics) | SQL extract, pandas cleaning, anomaly detection, disk forecast, chart, written finding |
 | [sql-query-cookbook](https://github.com/sbarba33/sql-query-cookbook) | 20 commented queries: window functions, cohorts, reconciliation, `EXPLAIN` before and after an index |
 | [data-quality-reconciliation](https://github.com/sbarba33/data-quality-reconciliation) | Two-store reconciliation: findings ranked by risk, dry-run fixes, read-only by design |
-| homelab-iam-and-access | *Planned.* Authentik OIDC and forward-auth patterns, access-review checklist |
-| homelab-network-playbook | *Planned.* DNS and DHCP design, switch-counter diagnosis, gateway migration |
+| [homelab-iam-and-access](https://github.com/sbarba33/homelab-iam-and-access) | Authentik OIDC and forward-auth patterns, access-review script, explicit not-claimed list |
+| [homelab-network-playbook](https://github.com/sbarba33/homelab-network-playbook) | Switch-counter error-rate analysis, DNS redundancy check, sanitized case studies |
 
 All showcase repos use **synthetic, seeded data**. No real hosts, users or tokens.
 
