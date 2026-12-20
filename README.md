@@ -34,4 +34,4 @@ All showcase repos use **synthetic, seeded data**. No real hosts, users or token
 
 ## Contact
 
-Email: [staceylawrence389@gmail.com](mailto:staceylawrence389@gmail.com)
+Email: [sbarba@athelara.com](mailto:sbarba@athelara.com)
