@@ -1,4 +1,4 @@
-# Hi, I'm Stacy
+# Hi, I'm Stacey Lawrence
 
 **Data analyst and infrastructure engineer.** I turn operational data into answers with SQL and Python, and I run the systems that data comes from.
 
