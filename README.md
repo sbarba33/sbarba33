@@ -15,7 +15,7 @@
 | --- | --- |
 | [homelab-data-analytics](https://github.com/sbarba33/homelab-data-analytics) | SQL extract, pandas cleaning, anomaly detection, disk forecast, chart, written finding |
 | [sql-query-cookbook](https://github.com/sbarba33/sql-query-cookbook) | 20 commented queries: window functions, cohorts, reconciliation, `EXPLAIN` before and after an index |
-| data-quality-reconciliation | *Planned.* Case study on finding a revoke bug by comparing two stores |
+| [data-quality-reconciliation](https://github.com/sbarba33/data-quality-reconciliation) | Two-store reconciliation: findings ranked by risk, dry-run fixes, read-only by design |
 | homelab-iam-and-access | *Planned.* Authentik OIDC and forward-auth patterns, access-review checklist |
 | homelab-network-playbook | *Planned.* DNS and DHCP design, switch-counter diagnosis, gateway migration |
 
